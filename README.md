@@ -236,7 +236,15 @@ Every circuit in Phase 1 and 2 is simulated in LTspice and calculated again in P
 
 The tests compare Python with all 23 LTspice results and the two motor speeds from Simulink. The rectifier values are within 0.5% and the inverter values within 1%, except the THD, which is within 0.1 percentage points. The motor speeds are the same with one decimal.
 
-The motor speed from Simulink is compared with a calculation by hand:
+The motor speed from Simulink is compared with a calculation by hand. Without load, the motor turns as fast as the field:
+
+$$n = \frac{60 \cdot f}{p} = \frac{60 \cdot 25}{2} = 750 \text{ rpm}$$
+
+Here $f$ is the frequency and $p$ is the number of pole pairs. With load, the motor lags behind until its torque is as strong as the load. The lag is then the load divided by $k$, and $30/\pi$ turns it from rad/s into rpm:
+
+$$n = 750 - \frac{10}{3.644} \cdot \frac{30}{\pi} \approx 723.8 \text{ rpm}$$
+
+The same calculation is in part 6 of `3-motor/build_motor_model.m`. The results agree:
 
 | Motor speed at 25 Hz | Simulink | By hand |
 | --- | --- | --- |
