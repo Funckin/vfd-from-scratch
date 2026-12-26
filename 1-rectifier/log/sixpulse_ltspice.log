@@ -1,0 +1,64 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\adria\Documents\VARFREDRI\1-rectifier\ltspice\sixpulse.net
+Start Time: Wed Dec 23 17:45:51 2026
+
+.step c=0.0001
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Compress1stOrder = true
+Compress2ndOrder = true
+Direct Newton iteration succeeded in finding operating point.
+
+.step c=0.00047
+Direct Newton iteration succeeded in finding operating point.
+
+.step c=0.001
+Direct Newton iteration succeeded in finding operating point.
+
+.step c=0.0047
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1.394 seconds.
+Total iterations: 64718
+
+Files loaded:
+C:\Users\adria\Documents\VARFREDRI\1-rectifier\ltspice\sixpulse.net
+C:\Users\adria\AppData\Local\LTspice\lib\cmp\standard.dio
+
+
+Measurement: vavg
+  step	AVG(V(out))	FROM	TO
+     1	531.269682677	0.2	0.3
+     2	541.623618093	0.2	0.3
+     3	543.336438634	0.2	0.3
+     4	543.871510904	0.2	0.3
+
+Measurement: vripple
+  step	PP(V(out))	FROM	TO
+     1	62.1778869629	0.2	0.3
+     2	20.8970947266	0.2	0.3
+     3	10.1428833008	0.2	0.3
+     4	2.17761230469	0.2	0.3
+
+Measurement: ripplepct
+  step	100*Vripple/Vavg
+     1	11.7036392232
+     2	3.85823181052
+     3	1.86677766842
+     4	0.400390949154
+
+Measurement: ipeak
+  step	MAX(I(D1))	FROM	TO
+     1	11.7118682861	0.2	0.3
+     2	16.5814723969	0.2	0.3
+     3	17.0586719513	0.2	0.3
+     4	17.1973247528	0.2	0.3
+
+Measurement: iavg
+  step	AVG(I(D1))	FROM	TO
+     1	1.77027188703	0.2	0.3
+     2	1.80407212398	0.2	0.3
+     3	1.80979748968	0.2	0.3
+     4	1.81153518455	0.2	0.3

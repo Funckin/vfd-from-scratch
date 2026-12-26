@@ -1,0 +1,56 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\adria\Documents\VARFREDRI\2-inverter\ltspice\halfbridge.net
+Start Time: Wed Dec 23 18:24:17 2026
+
+.step duty=0.1
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Compress1stOrder = true
+Compress2ndOrder = true
+Direct Newton iteration succeeded in finding operating point.
+
+.step duty=0.3
+Direct Newton iteration succeeded in finding operating point.
+
+.step duty=0.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step duty=0.7
+Direct Newton iteration succeeded in finding operating point.
+
+.step duty=0.9
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 2.912 seconds.
+Total iterations: 132984
+
+Files loaded:
+C:\Users\adria\Documents\VARFREDRI\2-inverter\ltspice\halfbridge.net
+C:\Users\adria\AppData\Local\LTspice\lib\cmp\standard.dio
+
+
+Measurement: vavg
+  step	AVG(V(sw))	FROM	TO
+     1	53.6018211843	0.008	0.01
+     2	161.947687351	0.008	0.01
+     3	270.293631147	0.008	0.01
+     4	378.639615262	0.008	0.01
+     5	486.985556133	0.008	0.01
+
+Measurement: iavg
+  step	AVG(I(L1))	FROM	TO
+     1	2.68292446533	0.008	0.01
+     2	8.1017815217	0.008	0.01
+     3	13.5140891237	0.008	0.01
+     4	18.9219625194	0.008	0.01
+     5	24.3341294234	0.008	0.01
+
+Measurement: iripple
+  step	PP(I(L1))	FROM	TO
+     1	0.965314149857	0.008	0.01
+     2	2.26549196243	0.008	0.01
+     3	2.70097827911	0.008	0.01
+     4	2.27457237244	0.008	0.01
+     5	0.98353767395	0.008	0.01

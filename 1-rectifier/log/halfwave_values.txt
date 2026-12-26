@@ -1,0 +1,14 @@
+HALF-WAVE RECTIFIER - LTspice results
+Simulated 2026-12-23, LTspice 26.1.1
+
+V1 = SINE(0 325 50), R1 = 0.5 ohm, R2 (load) = 100 ohm, default diode
+Measured from 200 ms to 300 ms
+
+       C (uF)     Vavg (V)     Vmax (V)     Vmin (V)  Vripple (V)   Ripple (%)    Ipeak (A)     Iavg (A)
+          100       183.94       322.48        70.85       251.64       136.80        10.63         1.84
+          470       271.81       321.64       223.60        98.04        36.07        29.90         2.71
+         1000       292.99       318.90       267.51        51.39        17.54        36.91         2.93
+         4700       303.27       309.01       297.54        11.47         3.78        40.20         3.03
+
+Vripple = Vmax - Vmin
+Ripple % = 100 * Vripple / Vavg

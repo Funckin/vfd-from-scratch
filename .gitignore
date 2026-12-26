@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Large files that LTspice makes again when a simulation is run
+*.raw
+*.db
+*.net
+**/ltspice/*.log
+
+# Files that MATLAB makes again when a model is run
+slprj/
+*.slxc
+*.autosave
+*.asv
+
+# Old files
+_to_delete/

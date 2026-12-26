@@ -1,0 +1,14 @@
+SINGLE-PHASE BRIDGE - LTspice results
+Simulated 2026-12-23, LTspice 26.1.1
+
+V1 = SINE(0 325 50), R1 = 0.5 ohm, R2 (load) = 100 ohm, default diodes
+Measured from 200 ms to 300 ms. Ipeak and Iavg are for one diode (D1).
+
+       C (uF)     Vavg (V)     Vmax (V)     Vmin (V)  Vripple (V)   Ripple (%)    Ipeak (A)     Iavg (A)
+          100       252.53       321.62       172.15       149.47        59.19        10.03         1.26
+          470       296.79       320.76       271.48        49.29        16.61        21.52         1.48
+         1000       306.15       318.44       293.56        24.88         8.13        24.54         1.53
+         4700       310.05       312.77       307.33         5.43         1.75        25.73         1.55
+
+Vripple = Vmax - Vmin
+Ripple % = 100 * Vripple / Vavg

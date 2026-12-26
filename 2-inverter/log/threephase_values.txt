@@ -1,0 +1,12 @@
+THREE-PHASE INVERTER WITH SINE PWM - LTspice results
+Simulated 2026-12-23, LTspice 26.1.1
+
+Vdc = 542 V, sine 25 Hz with m = 0.8, L = 10 mH and R = 20 ohm per phase
+THD calculated from the LTspice waveforms over one 25 Hz period
+
+     Switching (kHz)   25 Hz current (A)         DC part (A)             THD (%)
+                   1               10.79               0.001               15.48
+                   2               10.79              -0.000                7.93
+                   4               10.77               0.001                3.99
+                   8               10.75               0.001                2.02
+                  16               10.69              -0.002                1.06

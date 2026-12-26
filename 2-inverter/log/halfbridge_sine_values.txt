@@ -1,0 +1,13 @@
+HALF-BRIDGE WITH SINE PWM - LTspice results
+Simulated 2026-12-23, LTspice 26.1.1
+
+Vdc = 542 V, sine 25 Hz with m = 0.8, switching frequency = 5 kHz, L = 10 mH, R = 20 ohm
+
+Average current    13.51 A
+Highest current    24.79 A
+Lowest current      2.22 A
+
+From the waveforms:
+Amplitude of the 25 Hz voltage   216.6 V   (by hand 0.8 * 271 = 216.8 V)
+Amplitude of the 25 Hz current   10.80 A
+Average voltage                  270.5 V

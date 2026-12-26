@@ -1,0 +1,26 @@
+Version 4
+SymbolType CELL
+LINE Normal 0 0 0 28
+LINE Normal 0 68 0 96
+LINE Normal 0 68 -20 34
+LINE Normal -48 32 -28 32
+LINE Normal -48 64 -28 64
+CIRCLE Normal 3 31 -3 25
+CIRCLE Normal 3 71 -3 65
+WINDOW 0 16 32 Left 2
+WINDOW 3 16 64 Left 2
+SYMATTR Value SWITCH
+SYMATTR Prefix S
+SYMATTR Description Voltage-controlled switch
+PIN 0 0 NONE 0
+PINATTR PinName A
+PINATTR SpiceOrder 1
+PIN 0 96 NONE 0
+PINATTR PinName B
+PINATTR SpiceOrder 2
+PIN -48 32 NONE 0
+PINATTR PinName NC+
+PINATTR SpiceOrder 3
+PIN -48 64 NONE 0
+PINATTR PinName NC-
+PINATTR SpiceOrder 4

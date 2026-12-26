@@ -1,0 +1,14 @@
+SIX-PULSE RECTIFIER - LTspice results
+Simulated 2026-12-23, LTspice 26.1.1
+
+V1-V3 = 325 V peak, 50 Hz, 120 degrees apart, 0.5 ohm in each phase, R2 (load) = 100 ohm, default diodes
+Measured from 200 ms to 300 ms. Ipeak and Iavg are for one diode (D1).
+
+       C (uF)     Vavg (V)     Vmax (V)     Vmin (V)  Vripple (V)   Ripple (%)    Ipeak (A)     Iavg (A)
+          100       531.27       555.33       493.15        62.18        11.70        11.71         1.77
+          470       541.62       551.49       530.60        20.90         3.86        16.58         1.80
+         1000       543.34       548.28       538.14        10.14         1.87        17.06         1.81
+         4700       543.87       544.95       542.78         2.18         0.40        17.20         1.81
+
+Vripple = Vmax - Vmin
+Ripple % = 100 * Vripple / Vavg

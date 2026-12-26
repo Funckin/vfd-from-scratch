@@ -1,0 +1,11 @@
+HALF-BRIDGE, FIXED DUTY CYCLES - LTspice results
+Simulated 2026-12-23, LTspice 26.1.1
+
+Vdc = 542 V, switching frequency = 5 kHz, L = 10 mH, R = 20 ohm
+
+     Duty cycle      D*542 (V)       Vavg (V)       Iavg (A)    Iripple (A)
+            0.1           54.2           53.6           2.68           0.97
+            0.3          162.6          161.9           8.10           2.27
+            0.5          271.0          270.3          13.51           2.70
+            0.7          379.4          378.6          18.92           2.27
+            0.9          487.8          487.0          24.33           0.98

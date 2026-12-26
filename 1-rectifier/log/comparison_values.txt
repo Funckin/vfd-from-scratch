@@ -1,0 +1,23 @@
+COMPARISON OF THE THREE RECTIFIERS - LTspice results
+Same load (100 ohm), grid impedance (0.5 ohm per phase) and capacitors
+
+Ripple (%)
+    C (uF)     Half-wave rectifier     Single-phase bridge     Six-pulse rectifier
+       100                  136.80                   59.19                   11.70
+       470                   36.07                   16.61                    3.86
+      1000                   17.54                    8.13                    1.87
+      4700                    3.78                    1.75                    0.40
+
+Average output voltage (V)
+    C (uF)     Half-wave rectifier     Single-phase bridge     Six-pulse rectifier
+       100                  183.94                  252.53                  531.27
+       470                  271.81                  296.79                  541.62
+      1000                  292.99                  306.15                  543.34
+      4700                  303.27                  310.05                  543.87
+
+Peak current in one diode (A)
+    C (uF)     Half-wave rectifier     Single-phase bridge     Six-pulse rectifier
+       100                   10.63                   10.03                   11.71
+       470                   29.90                   21.52                   16.58
+      1000                   36.91                   24.54                   17.06
+      4700                   40.20                   25.73                   17.20

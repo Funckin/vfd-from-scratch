@@ -1,0 +1,68 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\adria\Documents\VARFREDRI\1-rectifier\ltspice\halfwave.net
+Start Time: Wed Dec 23 17:29:27 2026
+
+.step c=0.0001
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Compress1stOrder = true
+Compress2ndOrder = true
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step c=0.00047
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step c=0.001
+.OP point found by inspection.
+.OP point found by inspection.
+
+.step c=0.0047
+.OP point found by inspection.
+.OP point found by inspection.
+Total elapsed time: 1.289 seconds.
+Total iterations: 60411
+
+Files loaded:
+C:\Users\adria\Documents\VARFREDRI\1-rectifier\ltspice\halfwave.net
+C:\Users\adria\AppData\Local\LTspice\lib\cmp\standard.dio
+
+
+Measurement: vavg
+  step	AVG(V(out))	FROM	TO
+     1	183.942573494	0.2	0.3
+     2	271.805870576	0.2	0.3
+     3	292.993494305	0.2	0.3
+     4	303.265898559	0.2	0.3
+
+Measurement: vripple
+  step	PP(V(out))	FROM	TO
+     1	251.63634491	0.2	0.3
+     2	98.0402832031	0.2	0.3
+     3	51.390411377	0.2	0.3
+     4	11.4684143066	0.2	0.3
+
+Measurement: ripplepct
+  step	100*Vripple/Vavg
+     1	136.801578954
+     2	36.0699653012
+     3	17.5397789971
+     4	3.78163663015
+
+Measurement: ipeak
+  step	MAX(I(D1))	FROM	TO
+     1	10.6329717636	0.2	0.3
+     2	29.9020118713	0.2	0.3
+     3	36.9129142761	0.2	0.3
+     4	40.1972885132	0.2	0.3
+
+Measurement: iavg
+  step	AVG(I(D1))	FROM	TO
+     1	1.83746034743	0.2	0.3
+     2	2.71456167631	0.2	0.3
+     3	2.92609296216	0.2	0.3
+     4	3.02883233844	0.2	0.3
